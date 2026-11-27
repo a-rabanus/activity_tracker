@@ -5,23 +5,26 @@ step,label,hint
 4,drinking,im Sitzen
 5,stand_up,
 6,walking,
-7,open_door,
-8,stairs_down,
-9,stairs_up,
-10,stairs_down,
-11,stairs_up,
-12,wash_hands,ca. 30 s
-13,walking,
-14,jumping_jacks,ca. 30 s
-15,squats,ca. 30 s
-16,throw_ball,
-17,catch_ball,
+7,shaking_hands,
+8,open_door,
+9,stairs_down,
+10,stairs_up,
+11,stairs_down,
+12,stairs_up,
+13,open_door,
+14,wash_hands,ca. 30 s
+15,walking,
+16,jumping_jacks,ca. 30 s
+17,squats,ca. 30 s
 18,throw_ball,
 19,catch_ball,
-20,running,ca. 30 s
-21,walking,
-22,shaking_hands,
-23,sit_down,
-24,drinking,im Sitzen
-25,stand_up,
-26,sync,
+20,throw_ball,
+21,catch_ball,
+22,running,ca. 30 s
+23,walking,
+24,shaking_hands,
+25,sit_down,
+26,drinking,im Sitzen
+27,stand_up,
+28,shaking_hands,
+29,sync,

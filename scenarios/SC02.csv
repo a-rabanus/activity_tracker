@@ -12,15 +12,17 @@ step,label,hint
 11,drinking,im Stehen
 12,sit_down,
 13,stand_up,
-14,walking,
-15,stairs_down,
-16,stairs_up,
-17,stairs_down,
-18,stairs_up,
-19,open_door,
-20,wash_hands,ca. 30 s
-21,walking,
-22,sit_down,
-23,drinking,im Sitzen
-24,stand_up,
-25,sync,
+14,shaking_hands,
+15,walking,
+16,stairs_down,
+17,stairs_up,
+18,stairs_down,
+19,stairs_up,
+20,open_door,
+21,wash_hands,ca. 30 s
+22,walking,
+23,sit_down,
+24,drinking,im Sitzen
+25,stand_up,
+26, open_door,
+27,sync,
